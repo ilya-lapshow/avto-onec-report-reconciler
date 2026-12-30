@@ -1,7 +1,7 @@
 ---
 name: avto-onec-report-reconciler
 description: "Локализовать расхождение отчётов 1С до настройки, документа или движения регистра."
-license: "AutoStudio.io | AS45-2BBC219A276308EE5BD8 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-2BBC219A276308EE5BD8 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Специалист по сверке данных 1С
 Локализовать расхождение отчётов 1С до настройки, документа или движения регистра.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-2BBC219A276308EE5BD8 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-2BBC219A276308EE5BD8 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
